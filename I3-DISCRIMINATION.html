@@ -1,0 +1,100 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Discrimination</title>
+  <link rel="stylesheet" href="legalQUIZ.css">
+  <style>
+    .search-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .search-container input {
+      padding: 8px;
+      width: 250px;
+      font-size: 16px;
+    }
+    .search-container button {
+      padding: 8px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container visible">
+
+    <div style="text-align: center;">
+
+    </div>
+
+    <h1 style="text-align: center;">DISCRIMINATIONPHIL</h1>
+
+<div class="search-container">
+  <div style="text-align: center; margin-bottom: 20px;">
+    <input list="pages" id="searchInput" placeholder="Search for information...">
+    <datalist id="pages">
+      <option value="angeles city">
+      <option value="women">
+      <option value="pwd">
+    </datalist>
+    <button onclick="searchPage()" style="font-size: 1.5em; padding: 12px 24px;">Search</button>
+  </div>
+
+  <script>
+    function searchPage() {
+      const query = document.getElementById("searchInput").value.toLowerCase().trim();
+
+      const pages = {
+        "angeles city": "I3-CITYORDINANCE.html",
+        "women": "I3-WOMEN.html",
+        "pwd": "I3-PWD.html",
+      };
+
+      if (pages[query]) {
+        console.log("Redirecting to:", pages[query]);
+        window.location.href = pages[query];
+      } else {
+        alert("No matching page found. Try keywords like 'woman info' or 'pwd action'.");
+      }
+    }
+  </script>
+</div>
+
+  <h1>What is Discrimination?</h1>
+  <p>It means to treat someone not fair to others. This can happen because someone does not like something even if the other did not do wrong.</p>
+  <p>This can be because of age, gender, gender they love, or ability compared to others.</p>
+
+  <h2>How to find Discrimination</h2>
+  <ul>
+    <li>Employers who do not want to hire.</li>
+    <li>Getting paid less for the same work others do.</li>
+    <li>Public places that do not help a person go in.</li>
+    <li>A teacher who gives a student who did nothing wrong a harder time than others.</li>
+    <li>A doctor who gives treatment based on how the patient looks instead of their actual needs.</li>
+  </ul>
+  <p>To be discriminated can be many things, as long as it fits the meaning.</p>
+
+  <h2>Other Words</h2>
+  <ul>
+    <li><strong>Government</strong> – a system or group that manages a country. If it is a local Government, it is in a city or province.</li>
+    <li><strong>Rights</strong> – what someone is allowed to do and have, and must be protected by the government.</li>
+    <li><strong>Legal/Law</strong> – what the government has as a rule. A legal website can mean it is about the government, or the government made it for the people.</li>
+    <li><strong>Ordinance</strong> – legal system from the local area. This can be from the barangay or province.</li>
+    <li><strong>Marginalized</strong> – to treat a group like they are not important, and give them no power.</li>
+    <li><strong>Sexual orientation</strong> – gender that a person loves.</li>
+    <li><strong>Nationality</strong> – what country someone is from.</li>
+    <li><strong>Disability</strong> – a condition that makes it hard for a person to do something.</li>
+  </ul>
+
+  <a href="I3-CITYORDINANCE.html"><button>NEXT</button></a>
+	
+  
+    <h2>PLEASE READ</h2>
+    <p>This website is for information only. The site is not legal representation and does not act as a lawyer. If you have any concerns, please consult an attorney or a government office.</p>
+
+      </div>
+
+</body>

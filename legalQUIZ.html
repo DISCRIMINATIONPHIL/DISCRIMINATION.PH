@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discrimination Awareness Quiz</title>
+    <link rel="stylesheet" href="legalQUIZ.css">
+</head>
+<body>
+  <img src="media/binder.png" alt="binder" class="binder">
+
+  <div class="container" id="quizContainer">
+    <div style="text-align: center;">
+  <img src="media/icon.png" width="110" height="100" alt="website logo">
+  </div>
+  
+  <a href="learn-discrimination.html"><button>Back to Home</button></a>
+    <h1>Discrimination Awareness Quiz</h1>
+    <form id="quizForm">
+      <div class="question">
+        <label for="group">Which group do you think of yourself?</label>
+        <select id="group" required>
+          <option value="">-- Choose one --</option>
+          <option value="women">Vulnerable Women</option>
+          <option value="pwd">Persons with Disabilities (PWDs)</option>
+          <option value="elderly">Elderly</option>
+          <option value="lgbt">LGBT (Lesbian, Gay, Bisexual, Trans, other)</option>
+          <option value="none">None apply, but I want to learn</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label for="area">In which part of life do you find discrimination?</label>
+        <select id="area" required>
+          <option value="">-- Choose one --</option>
+          <option value="work">Workplace</option>
+          <option value="school">Education</option>
+          <option value="public">Public spaces</option>
+		  <option value="work">Healthcare</option>
+          <option value="family">Home</option>
+          <option value="none">None</option>
+        </select>
+      </div>
+
+      <div class="question">
+        <label>Do you see this problem happening more than once?</label>
+        <label><input type="radio" name="instances" value="yes" required> Yes</label>
+        <label><input type="radio" name="instances" value="no"> No</label>
+      </div>
+
+      <div class="question">
+        <label>Do you know your legal rights?</label>
+        <label><input type="radio" name="awareness" value="yes" required> Yes</label>
+        <label><input type="radio" name="awareness" value="no"> No</label>
+      </div>
+
+      <button type="submit">See Results</button>
+    </form>
+	
+	    <h2>PLEASE READ</h2>
+    <p>This website is for information only. The site is not legal representation and does not act as a lawyer. If you have any concerns, please consult an attorney or a government office.</p>
+
+  </div>
+  
+  
+
+ <script>
+  window.onload = () => {
+    document.getElementById('quizContainer').classList.add('visible');
+  };
+
+  document.getElementById('quizForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+
+    const group = document.getElementById('group').value;
+    const area = document.getElementById('area').value;
+    const instances = document.querySelector('input[name="instances"]:checked').value;
+    const awareness = document.querySelector('input[name="awareness"]:checked').value;
+
+    let resultPage = '';
+
+    if (group === 'none') {
+      resultPage = 'learn-more.html';
+    } else if (instances === 'yes') {
+      resultPage = `${group}-action.html`;
+    } else {
+      resultPage = `${group}-learn.html`;
+    }
+
+    const container = document.getElementById('quizContainer');
+    container.classList.remove('visible'); // triggers CSS fade-out
+
+    setTimeout(() => {
+      window.location.href = resultPage;
+    }, 800); // match this with your CSS transition duration
+  });
+</script>
+</body>
+</html>

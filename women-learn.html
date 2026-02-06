@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn More: Vulnerable Women</title>
+    <link rel="stylesheet" href="legalQUIZ.css">
+</head>
+<body>
+  <div class="container visible">
+      <div style="text-align: center;">
+  <img src="media/icon.png" width="110" height="100" alt="website logo">
+  	  	  	      <img src="media/bar.png" alt="border">
+  </div>
+    <h1>Legal Literacy: Rights of Vulnerable Women</h1>
+    <p>
+      As a woman, especially one in a vulnerable situation, you are protected under Philippine law.
+      Laws like the Magna Carta of Women (RA 9710) and RA 6725 provide protections in employment,
+      education, and access to services.
+    </p>
+    <p>
+      Learn about your rights:
+      <ul>
+        <li>Equal pay and employment opportunities</li>
+        <li>Protection from sexual harassment and violence</li>
+        <li>Access to reproductive health care</li>
+        <li>Right to participate in making policies and taking leadership roles</li>
+      </ul>
+    </p>
+    <p>
+      These rights exist even if you have not experienced direct discrimination.
+      Educating yourself is a powerful step toward empowerment.
+    </p>
+	 <a href="learn-more.html"><button>Test your Knowledge</button></a>
+    <a href="legalQUIZ.html"><button>Back to Quiz</button></a>
+    <audio id="clickSound" src="media/click.mp3" preload="auto"></audio>
+  </div>
+
+  <script>
+    const backButton = document.getElementById('backButton');
+    const clickSound = document.getElementById('clickSound');
+
+    backButton.addEventListener('click', function(event) {
+      event.preventDefault();
+      clickSound.play();
+      setTimeout(() => {
+        window.location.href = backButton.href;
+      }, 300);
+    });
+	  </script>
+	  
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Discrimination</title>
+  <link rel="stylesheet" href="legalQUIZ.css">
+  <style>
+    .search-container {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .search-container input {
+      padding: 8px;
+      width: 250px;
+      font-size: 16px;
+    }
+    .search-container button {
+      padding: 8px 15px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container visible">
+
+    <div style="text-align: center;">
+      <img src="media/icon.png" width="240" height="230" alt="website logo">
+	      <h1 style="text-align: center;">DISCRIMINATIONPHIL</h1>
+    </div>
+
+<div class="search-container">
+  <div style="text-align: center; margin-bottom: 20px;">
+    <input list="pages" id="searchInput" placeholder="Search for information...">
+    <datalist id="pages">
+      <option value="Getting help as a WOMAN">
+	  <option value="Getting help as ELDERLY">
+      <option value="Getting help as PWD (disability)">
+      <option value="Getting help as someone LGBT+">
+
+      <option value="How WOMEN are in discrimination?">
+	  <option value="How the ELDERLY are in discrimination?">
+      <option value="How PWD (disability) are in discrimination">
+      <option value="How LGBT+ people are in discrimination ">
+	  
+    </datalist>
+    <button onclick="searchPage()" style="font-size: 1.5em; padding: 12px 24px;">Search</button>
+  </div>
+
+  <script>
+    function searchPage() {
+      const query = document.getElementById("searchInput").value.toLowerCase().trim();
+
+      const pages = {
+        "women info": "women-learn.html",
+        "women action": "women-action.html",
+        "pwd info": "pwd-learn.html",
+        "pwd action": "pwd-action.html",
+        "lgbt info": "lgbt-learn.html",
+        "lgbt action": "lgbt-action.html",
+        "elderly info": "elderly-learn.html",
+        "elderly action": "elderly-action.html"
+      };
+
+      if (pages[query]) {
+        console.log("Redirecting to:", pages[query]);
+        window.location.href = pages[query];
+      } else {
+        alert("No matching page found. Try searching key words already given in the search. Please contact DISCRIMINATIONPHIL if you do not understand.");
+      }
+    }
+  </script>
+</div>
+
+    <h2>What is Discrimination?</h2>
+    <p>It means to treat someone not fair to others. This can happen because someone does not like something even if the other did not do wrong. Learn more below.</p>
+    <p>This can be because of age, gender, gender they love, or how much they can do compared to others.</p>
+	
+	      <div style="text-align: center;">
+    <a href="legalQUIZ.html"><button>Discrimination FORM</button></a>
+	</div>
+
+    <h2>How to find Discrimination</h2>
+    <p>Discrimination can happen with...</p>
+    <li>Employers who do not want to hire.</li>
+    <li>Getting paid less for the same work others do.</li>
+    <li>Public places that do not help a person go in.</li>
+    <li>A teacher who gives a student who did nothing wrong a harder time than others.</li>
+    <li>A doctor who gives treatment based on how the patient looks instead of their actual needs.</li>
+    <p>To be discriminated can be many things, as long as it fits the meaning.</p>
+  
+      <div style="text-align: center;">
+    <a href="RESOURCES.html"><button>Contact for Help</button></a>
+    <a href="NEWS.html"><button>Discrimination NEWS</button></a>
+    <a href="games-directory.html"><button>TEST your knowledge</button></a>
+	<a href="suggest.html"><button>Submit Suggestions</button></a>
+	</div>
+	
+  
+    <h2>PLEASE READ</h2>
+    <p>This website is for information only. The site is not legal representation and does not act as a lawyer. If you have any concerns, please consult an attorney or a government office.</p>
+
+      </div>
+
+</body>
+

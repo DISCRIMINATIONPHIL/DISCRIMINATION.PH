@@ -1,0 +1,115 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Discrimination</title>
+  <link rel="stylesheet" href="legalQUIZ.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .article {
+      display: none;
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+    .article.active {
+      display: block;
+    }
+    .nav-arrows {
+      text-align: center;
+      margin: 20px 0;
+    }
+    .arrow-btn {
+      font-size: 24px;
+      padding: 10px 20px;
+      cursor: pointer;
+      border: none;
+      background: #45a049;
+      color: white;
+      border-radius: 8px;
+    }
+    .arrow-btn:hover {
+      background: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <img src="media/binder.png" alt="binder" class="binder">
+
+  <div class="container visible">
+    <div style="text-align: center;">
+      <img src="media/icon.png" width="110" height="100" alt="website logo">
+      <img src="media/bar.png" alt="border">
+    </div>
+	
+	    <div class="nav-arrows">
+      <button class="arrow-btn" onclick="prevArticle()">⬅ Prev</button>
+      <button class="arrow-btn" onclick="nextArticle()">Next ➡</button>
+    </div>
+
+
+</style>
+    
+    <!-- ARTICLE 1 -->
+    <div class="article active">
+      <h1 style="text-align:center;">Discrimination News 2025</h1>
+      <h2>Philippines: Gender Equality Gets Teeth: DO 251-25 and What Employers Must Do</h2>
+	          <p>Published May 22, 2025 | By Rashel Ann Pomoy & Annie Erika Dee</p>
+      <div style="text-align: center;">
+        <img src="media/paygap.jpg" alt="Pay gap visual representation">      </div>
+      <p>Gender equality in the workplace is not new in the Philippines, with pay gaps and bias quietly surviving. DO 251-25 by the Department of Labour and Employment (DOLE) is designed to change this. </p>
+      <p>DO 251-25 states that women should receive the same pay as men for work that is of equal worth, it does not have to be the same work has similar value.</p>
+      <p>It recognizes pay gaps related to performance, experience, or location, or some other feature that lack reason.</p>
+      <p>Employers should take proactive steps to align with the new regulations, such as reviewing present salary and employee policies.</p>
+      <a href="learn-discrimination.html"><button>Back to Home</button></a>
+    </div>
+
+    <!-- ARTICLE 2 -->
+    <div class="article">
+      <h1 style="text-align:center;">Discrimination News 2025</h1>
+      <h2>PCW touts 50 years of championing gender equality, women empowerment</h2>
+	        <p>Published January 7, 2025 | By Marita Moaje</p>
+      <div style="text-align: center;">
+        <img src="media/womenrights.jpg" alt="anniversary picture of the Philippine Commission on Women">
+      </div>
+      <p>The Philippine Commission on Women marks its 50th anniversary at SMX Convention Center in Pasay City. This year’s theme is “50 Years of Empowerment: PCW Leading Progress, Championing Women and Weaving a Brighter Future for Bagong Pilipinas.”</p>
+      <p>Moving forward, the commission said it plans to introduce a results-based management approach to monitor the effectiveness of GAD plans, budgets, and annual reports to ensure that every initiative creates a positive impact for women and girls.</p>
+      
+      <div style="text-align: center;">
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/b0XRjfsBAfU?si=lm60lFoYO_98S1L2"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <a href="learn-discrimination.html"><button>Back to Home</button></a>
+    </div>
+
+  <script>
+    let current = 0;
+    const articles = document.querySelectorAll(".article");
+
+    function showArticle(index) {
+      articles.forEach((article, i) => {
+        article.classList.toggle("active", i === index);
+      });
+    }
+
+    function nextArticle() {
+      current = (current + 1) % articles.length;
+      showArticle(current);
+    }
+
+    function prevArticle() {
+      current = (current - 1 + articles.length) % articles.length;
+      showArticle(current);
+    }
+  </script>
+</body>
+</html>
